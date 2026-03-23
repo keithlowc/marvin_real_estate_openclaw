@@ -1,0 +1,60 @@
+# Git ignore for all_workspaces
+# Files and folders to NOT commit to git
+
+# ============================
+# Secrets & Credentials
+# ============================
+credentials/
+identity/
+*.json
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+*.ovpn
+.env
+.env.*
+secrets/
+tokens/
+auth-profiles.json
+
+# ============================
+# Session & Logs
+# ============================
+*.log
+logs/
+sessions/
+*.log.*
+audit_logs/
+
+# ============================
+# System Files
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.cache/
+
+# ============================
+# Memory & State
+# ============================
+memory/
+*.db
+*.sqlite
+
+# ============================
+# Temporary Files
+# ============================
+tmp/
+temp/
+tmp_*
+*.tmp
+
+# ============================
+# Instance-Specific
+# ============================
+BOOTSTRAP.md
